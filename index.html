@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meio ano de nós</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="hero fade">
+        <div>
+            <h1>EU TE AMO MEU AMOR 💕<br>1 ano com você<br>APENAS O UM POUCO DE MUITO.</h1>
+
+
+            <div class="scroll-hint">
+                arraste para baixo
+                <span>↓</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="fade">
+        <h2>Isso é pra você</h2>
+        <p>
+            Esse site é um pedaço do que sinto por você.<br><br>
+            É sobre como tudo ficou mais bonito,
+            mais leve e mais verdadeiro
+            desde que você chegou.
+        </p>
+    </section>
+
+    <section class="fade">
+        <h2>Nossos momentos!</h2>
+        <div class="gallery">
+            <img src="foto1.jpeg">
+            <img src="foto2.jpeg">
+            <img src="foto3.jpeg">
+        </div>
+    </section>
+
+    <section id="carta" class="fade">
+        <h2>Paola,</h2>
+        <p>
+            Você é o que motiva e ajuda nos meus dias difíceis,
+            alegria nos dias leves
+            e a quem mais amo em todos eles.<br><br>
+
+            Amar você todo esse tempo
+            foi a coisa mais natural que já vivi.
+            Mesmo passando por tantos problemas juntos,
+            sempre escolhi você!<br><br>
+
+            Se depender de nos,
+            vamos vier juntos para sempre!.<br><br>
+
+            <strong>EU TE AMO PAOLA</strong>
+        </p>
+    </section>
+
+    <footer class="fade">
+        Sempre você.<br><br>
+        Com amor,<br>
+        <strong>wil</strong> 💖
+    </footer>
+
+    <script>
+        const elements = document.querySelectorAll('.fade');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show');
+                }
+            });
+        }, { threshold: 0.2 });
+
+        elements.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+
+</html>
